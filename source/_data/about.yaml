@@ -1,0 +1,194 @@
+title: 关于 Solitude
+
+contentinfo: # Top personal information display
+  sup: 你好，欢迎来到演示站 👋
+  name: 这里是 Solitude # Name
+  title: Hexo 主题, 配置示例, 使用教程, 设计实践 # Introduction
+  tip: 简洁与丰富并存
+  slogan: 让内容自然成为主角
+  mask:
+    - 清晰的信息层级
+    - 舒适的阅读体验
+    - 丰富的页面组件
+    - 持续维护与改进
+
+skills: # Add as needed
+  title: 主题技术
+  subtitle: 从内容生成到页面呈现
+  tags:
+    - title: HTML
+      # img: https://skillicons.dev/icons?i=html
+      icon: fab fa-html5
+      color: "#e9572b"
+    - title: JavaScript
+      # img: https://skillicons.dev/icons?i=javascript
+      icon: fab fa-js
+      color: "#f7cb4f"
+    - title: Pug
+      icon: fas fa-code
+      color: "#a86454"
+    - title: Stylus
+      icon: fas fa-palette
+      color: "#ff6347"
+    - title: Git
+      # img: https://skillicons.dev/icons?i=git
+      icon: fab fa-git
+      color: "#df5b40"
+    - title: Node.js
+      icon: fab fa-node-js
+      color: "#68a063"
+
+careers:
+  title: 项目历程
+  subtitle: 在持续迭代中打磨体验
+  image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1600&q=80"
+  items:
+    - color: "#357ef5"
+      school: Solitude
+      major: 开源 Hexo 主题
+
+motto:
+  title: 座右铭
+  prefix: 保持克制，
+  content: 认真表达。
+
+expertise:
+  title: 设计重点
+  prefix: 内容, 交互, 性能
+  specialist: 持续优化
+  content: 博客体验
+  level: MAX
+
+cause:
+  tip: 初衷
+  title: 为什么建立这个网站？
+  content:
+    <br>这个网站是 Solitude 的在线演示，也是一个可直接参考的 <b>配置与内容样例</b>。你可以在这里了解主题的首页、文章、友链、装备、音乐和关于页如何协同工作。
+    <br>
+    站内教程聚焦 <b>真实的使用场景</b>：从外挂标签、侧边栏组件到第三方插件样式，尽量说明需要修改的位置、配置方式与最终效果。
+    <br>
+    如果这里的示例能让你的博客搭建过程更顺畅，这个演示站就完成了它最重要的使命。
+    <br>
+
+# comic 和 like-technology 二选一 你全要也可以
+likes:
+  - type: "comic"
+    tips: 爱好番剧 # 右上角提示
+    title: 追番 # 标题
+    subtips: "科幻、动漫、喜剧" # 左下小字，可不要
+    list: # 最好就是五个或以上，相信你们肯定没那么少的。
+      - name: 你的名字 # 动漫或影视名
+        href: https://movie.douban.com/subject/26683290/ # B站或豆瓣某个位置
+        cover: https://images.418121.xyz/file/blog/covers/p2910701461.webp # 封面图
+      - name: 四月是你的谎言
+        href: https://www.bilibili.com/bangumi/media/md1699
+        cover: https://images.418121.xyz/file/blog/covers/p2232343678.webp
+      - name: 流浪地球2
+        href: https://movie.douban.com/subject/35267208/
+        cover: https://images.418121.xyz/file/blog/covers/p2886653882.webp
+      - name: 花束般的恋爱
+        href: https://movie.douban.com/subject/34874432/
+        cover: https://images.418121.xyz/file/blog/covers/p2868462052.webp
+      - name: 天气之子
+        href: https://movie.douban.com/subject/30402296/
+        cover: https://images.418121.xyz/file/blog/covers/p2558022335.webp
+    button: false # false 可以关闭右边按钮
+    button_link: "/pyq/" # 跳转路径
+    button_text: "观看记录" # 按钮文字
+  - type: "like-technology"
+    bg: "https://images.418121.xyz/file/blog/page/movie.webp"
+    tips: "与她一起看"
+    title: "影视偏好"
+    subtips: "科幻、动漫、喜剧"
+    button: true
+    button_link: "/pyq/"
+    button_text: "观看记录"
+  - type: "like-music"
+    bg: "https://images.418121.xyz/file/blog/page/yy.webp"
+    tips: "粤语、流行"
+    title: "私人歌单"
+    subtips: "账号密码：ymx"
+    button: true
+    button_link: "https://music.418121.xyz/app/#/login/"
+    button_text: "音乐库"
+
+award:
+  enable: true
+  description: 感谢大家的支持和鼓励。因为你们，我感到写作博客可以为你们创造价值。这将使我在这条路上走得更远。
+  tips: "总金额: ¥ {sum}, 将用于博客的维护和更新。"
+rewardList: # Bottom donations
+  - name: 悦华
+    money: 5
+    time: 2023-04-20
+    icon: fab fa-weixin
+    color: "#09bb07"
+  - name: 糕小菜
+    money: 6.66
+    time: 2023-08-11
+    icon: fab fa-alipay
+  - name: 木木
+    money: 5
+    time: 2023-08-11
+    icon: fab fa-weixin
+  - name: 悦华
+    money: 56
+    time: 2023-08-25
+    icon: fab fa-weixin
+  - name: 糕小菜
+    money: 3.33
+    time: 2023-12-24
+    icon: fab fa-alipay
+  - name: 爱发电用户_G6sk
+    money: 5
+    time: 2023-11-08
+    icon: fab fa-gratipay
+  - name: 爱发电用户_pShm
+    money: 10
+    time: 2024-03-08
+    icon: fab fa-gratipay
+  - name: -你呀
+    money: 28
+    time: 2024-04-03
+    icon: fab fa-gratipay
+  - name: 虎了吧唧
+    money: 28
+    time: 2024-04-08
+    icon: fab fa-gratipay
+  - name: 爱发电用户_DkdV
+    money: 28
+    time: 2024-04-10
+    icon: fab fa-gratipay
+  - name: 爱发电用户_f4bd6
+    money: 28
+    time: 2024-04-12
+    icon: fab fa-gratipay
+
+game:
+  - title: 游戏爱好
+    img: https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Twitch_0.jpg
+    subtitle: 英雄联盟
+    box_shadow: "0 -69px 203px 11px #04120f inset"
+    mode:
+      name: 大乱斗
+      tip: 极地大乱斗模式
+      img: https://ddragon.leagueoflegends.com/cdn/16.14.1/img/map/map12.png
+    heroes:
+      - name: 老鼠
+        img: https://ddragon.leagueoflegends.com/cdn/16.14.1/img/champion/Twitch.png
+      - name: 妮蔻
+        img: https://ddragon.leagueoflegends.com/cdn/16.14.1/img/champion/Neeko.png
+      - name: 慧
+        img: https://ddragon.leagueoflegends.com/cdn/16.14.1/img/champion/Hwei.png
+      - name: 梅尔
+        img: https://ddragon.leagueoflegends.com/cdn/16.14.1/img/champion/Mel.png
+      - name: 小火龙
+        img: https://ddragon.leagueoflegends.com/cdn/16.14.1/img/champion/Smolder.png
+      - name: 龙王
+        img: https://ddragon.leagueoflegends.com/cdn/16.14.1/img/champion/AurelionSol.png
+    tips_right: 联盟四区
+    tips_right_tip: 跨区匹配支持 比尔吉沃特 弗雷尔卓德 扭曲丛林
+  - title: 游戏爱好
+    img: "https://images.unsplash.com/photo-1610890716171-6b1bb98ffd09?auto=format&fit=crop&w=1600&q=80"
+    subtitle: 狼人杀
+    box_shadow: "0 -69px 203px 11px #415dc9 inset"
+    tips_left: ID 1333E3FF
