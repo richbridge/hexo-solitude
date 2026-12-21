@@ -32,7 +32,7 @@ nav:
   # 左侧盒子
   group:
    project: # name
-     Solitude: https://github.com/everfu/hexo-theme-solitude || /img/pwa/favicon.ico # name: url || icon
+     安知鱼: https://fanrich.eu.org || https://s2.loli.net/2025/03/28/W1un7SNJaT2UCA9.png # name: url || icon
 
   # Menu
   # 菜单
@@ -101,34 +101,34 @@ hometop:
   recommendList:
     - order: 1
       sup: 置顶
-      title: Solitude 官方文档
-      url: https://solitude.js.org/
+      title: KDesign 企业级 React UI 组件库 · 完整使用手册
+      url: https://richfan.eu.org/2026/06/17/%E7%A8%8B%E6%8A%80/php/ThinkPHP8%E5%BE%AE%E6%9C%8D%E5%8A%A1%E6%9E%B6%E6%9E%84%E5%AE%9E%E6%88%98-%E6%9E%84%E5%BB%BA%E9%AB%98%E5%8F%AF%E7%94%A8API%E7%BD%91%E5%85%B3%E7%B3%BB%E7%BB%9F-PHP%E5%BE%AE%E6%9C%8D%E5%8A%A1%E6%95%99%E7%A8%8B/
       img: https://files.seeusercontent.com/2026/03/11/2Nzb/bg.avif
-      color: "none"
+      color: "#566556"
     - order: 2
       sup: 置顶
-      title: Solitude 官方文档
-      url: https://solitude.js.org/
+      title: ThinkPHP8微服务架构实战：构建高可用API网关系统
+      url: https://richfan.eu.org/2026/06/17/%E7%A8%8B%E6%8A%80/php/ThinkPHP8%E5%BE%AE%E6%9C%8D%E5%8A%A1%E6%9E%B6%E6%9E%84%E5%AE%9E%E6%88%98-%E6%9E%84%E5%BB%BA%E9%AB%98%E5%8F%AF%E7%94%A8API%E7%BD%91%E5%85%B3%E7%B3%BB%E7%BB%9F-PHP%E5%BE%AE%E6%9C%8D%E5%8A%A1%E6%95%99%E7%A8%8B/
       img: https://files.seeusercontent.com/2026/03/11/2Nzb/bg.avif
-      color: "none"
+      color: "#232323"
     - order: 3
       sup: 置顶
-      title: Solitude 官方文档
-      url: https://solitude.js.org/
+      title: WebMagic 使用教程
+      url: https://richfan.eu.org/2026/12/02/%E7%A8%8B%E6%8A%80/crawler/WebMagic%20%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/
       img: https://files.seeusercontent.com/2026/03/11/2Nzb/bg.avif
-      color: "none"
+      color: "#323232"
     - order: 4
       sup: 置顶
-      title: Solitude 官方文档
-      url: https://solitude.js.org/
+      title: Sa-Token PHP 使用手册
+      url: https://richfan.eu.org/2026/06/17/%E7%A8%8B%E6%8A%80/php/sa-token/
       img: https://files.seeusercontent.com/2026/03/11/2Nzb/bg.avif
-      color: "none"
+      color: "#123321"
     - order: 5
       sup: 置顶
-      title: Solitude 官方文档
-      url: https://solitude.js.org/
+      title: 第三章 个人所得税风险指引
+      url: https://richfan.eu.org/2026/04/28/%E7%A8%8E%E6%8A%80/%E7%A8%8E%E5%8A%A1%E5%90%88%E8%A7%84%E7%AE%A1%E7%90%86%E5%AE%9E%E5%8A%A1%E6%8C%87%E5%8D%97%2017%E4%B8%AA%E7%A8%8E%E8%B4%B9327%E4%B8%AA%E9%A3%8E%E9%99%A9%E7%82%B9%E5%92%8C%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88/%E7%AC%AC%E4%B8%89%E7%AB%A0%20%E4%B8%AA%E4%BA%BA%E6%89%80%E5%BE%97%E7%A8%8E%E9%A3%8E%E9%99%A9%E6%8C%87%E5%BC%95/
       img: https://files.seeusercontent.com/2026/03/11/2Nzb/bg.avif
-      color: "none"
+      color: "#136112"
 # --------------------------- end ---------------------------
 
 # --------------------------- start ---------------------------
@@ -546,26 +546,26 @@ rightside:
 footer:
   # 社交图标
   information:
-    author: true # img url / false
+    author: https://files.seeusercontent.com/2026/04/08/jo2D/logo.png # img url / false
     left:
-      Github: https://github.com/everfu || fab fa-github # 名称: 链接 || 图标
-      Mail: mailto:o@everfu.org || far fa-envelope
+      Github: https://github.com/richbridge || fab fa-github # 名称: 链接 || 图标
+      Mail: mailto:richffan@outlook.com || far fa-envelope
     right:
-      Bilibili: https://space.bilibili.com/1329819902 || fab fa-bilibili
-      Douyin: https://v.douyin.com/iJsLc8jt/ || fab fa-tiktok
+      Bilibili: https://space.bilibili.com/357338380 || fab fa-bilibili
+      Weibo: https://weibo.com/u/6067824622 || fab fa-weibo
   # 友情链接
-  group:
-    导航:
-      Archives: /archives/
-      Categories: /categories/
-      Tags: /tags/
-    排列:
-      Cookies: /cookies/
-      Privacy: /privacy/
-      Copyright: /copyright/
+  # group:
+  #   导航:
+  #     Archives: /archives/
+  #     Categories: /categories/
+  #     Tags: /tags/
+  #   排列:
+  #     Cookies: /cookies/
+  #     Privacy: /privacy/
+  #     Copyright: /copyright/
 
   # 随机友链
-  randomlink: true # 随机友链
+  randomlink: false # 随机友链
 
   # 备案
   beian:
@@ -586,9 +586,9 @@ footer:
         - fab fa-creative-commons-by
         - fab fa-creative-commons-nc
         - fab fa-creative-commons-nd
-    - name: boringbay
-      url: https://boringbay.com/
-      img: https://boringbay.com/api/badge/www.efu.me
+    # - name: boringbay
+    #   url: https://boringbay.com/
+    #   img: https://boringbay.com/api/badge/www.efu.me
 # --------------------------- end ---------------------------
 
 # --------------------------- start ---------------------------
